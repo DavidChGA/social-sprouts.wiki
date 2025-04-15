@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  Manual de uso - Social Sprouts
+  Manual de usuario - Social Sprouts
 </h1>
 
 ## **Índice**
