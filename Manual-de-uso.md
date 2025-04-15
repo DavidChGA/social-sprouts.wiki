@@ -1,7 +1,6 @@
 
 
-**Manual de uso**  
-**![][image1]**
+*Manual de uso*
 
 ## Introducción al manual de uso {#introducción-al-manual-de-uso}
 
