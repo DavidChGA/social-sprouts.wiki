@@ -1,19 +1,16 @@
-
 <h1 align="center">
-
-Manual de uso
-
+  Manual de uso - Social Sprouts
 </h1>
 
-**Índice**
+## **Índice**
 
-[Introducción al manual de uso](#introduccion-al-manual-de-uso)
+[Introducción](#introducción)
 
 [Pantalla de inicio](#pantalla-de-inicio)
 
-[Menú de configuración del usuario](#menu-de-configuracion-del-usuario)
+[Menú de configuración del usuario](#menú-de-configuración-del-usuario)
 
-[Menú de configuración del modo Partida](#menu-de-configuracion-del-modo-partida)
+[Menú de configuración del modo Partida](#menú-de-configuración-del-modo-partida)
 
 [Modo Partida](#modo-partida)
 
@@ -25,14 +22,15 @@ Manual de uso
 
 [Minijuego Emociones](#minijuego-emociones)
 
-[Menú configuración Emociones](#menu-configuracion-emociones)
+[Menú configuración Emociones](#menú-configuración-emociones)
 
 [Minijuego Secuencia](#minijuego-secuencia)
 
-[Menú configuración Secuencia](#menu-configuracion-secuencia)
+[Menú configuración Secuencia](#menú-configuración-secuencia)
 
+***
 
-## Introducción al manual de uso
+## Introducción
 
 Toda la aplicación tiene por método de navegación e interacción el uso de toques ya que en su gran mayoría funciona a través de la interrelación de botones y pantallas. En adición, en los menús de configuración tanto de los juegos presentes en la aplicación como del usuario existen tanto campos desplegables (cuya opción será seleccionada de igual manera tocando en el recuadro correspondiente) y campos de escritura en los que se desplegará el teclado y el usuario deberá rellenar con la información solicitada. Además para navegar a una pantalla anterior pueden ser empleados tanto el botón de retroceso del dispositivo en caso de tenerlo como el empleo del gesto de retroceso (deslizando el dedo desde el borde izquierdo hacia la derecha).
 
@@ -40,9 +38,7 @@ Toda la aplicación tiene por método de navegación e interacción el uso de to
 
 Según abrimos la aplicación se nos muestra la página de inicio, que contará con los botones para acceder al Modo Partida, modo Minijuegos y las configuraciones del usuario y el modo Partida. Podemos ver esta pantalla en la imagen 1\.
 
-## ![][image2]
-
-    Imagen 1 “Pantalla de Inicio de la App”
+<p align="center"><em>Imagen 1 - “Pantalla de Inicio de la App”</em></p>
 
 ### Menú de configuración del usuario
 
@@ -50,16 +46,13 @@ Para acceder a este menú desde la pantalla de inicio deberemos pulsar en el bot
 
 En esta pantalla, la cual se puede ver en la imagen 2, podremos gestionar el usuario que utilizará en ese momento la app. Tendremos la opción de usar uno creado previamente (lo que cargará su configuración para la sesión) o crear uno nuevo, en ambos casos para confirmar el cambio se debe dar clic a ‘Guardar configuración’. En caso de querer crear uno nuevo, damos clic en ‘Usuarios’ y seleccionamos la opción de ‘Nuevo Usuario’. Se nos mostrará un formulario solicitando un nombre, edad (inicializada a 8 por defecto), género (Femenino, Masculino, No binario), grado de Tea (Grado 1, Grado 2, Grado 3\) y un botón pulsador que determinará si los sonidos de la aplicación estén activados o no. Una vez configurado el usuario se procederá a tocar el botón de la parte inferior ‘Guardar configuración’ que guardará los datos y nos devolverá a la pantalla de inicio.
 
-## ![][image3]
-
-                                                                   Imagen 2 “Pantalla de Configuración de Usuario”
+<p align="center"><em>Imagen 2 - “Pantalla de Configuración de Usuario”</em></p>
 
 ### Menú de configuración del modo Partida
 
-Para acceder a este menú desde la pantalla de inicio deberemos pulsar en el botón cuyo icono es un engranaje, al hacerlo veremos lo que se muestra en la imagen 3\. 
+Para acceder a este menú desde la pantalla de inicio deberemos pulsar en el botón cuyo icono es un engranaje, al hacerlo veremos lo que se muestra en la imagen 3. 
 
-![][image4]  
-Imagen 3 “Pantalla de Configuración de Sesión”
+<p align="center"><em>Imagen 3 - “Pantalla de Configuración de Sesión”</em></p>
 
 Esta pantalla nos permite configurar la sesión que queramos guardar en la app, cada sesión quedará configurada para el usuario que esté logueado en el momento en que se modifica la sesión.
 
@@ -73,16 +66,13 @@ Para acceder a este menú desde la pantalla de inicio deberemos pulsar en el bot
 
 Para acceder a este menú desde la pantalla de inicio deberemos pulsar en el botón cuyo texto indica ‘Modo minijuegos’. Una vez seleccionado se nos abrirá la pantalla de selección de minijuego, visible en la imagen 4, en la que aparecen tanto niveles preconfigurados de los 3 minijuegos de los que dispone la aplicación (Vocabulario, Emociones y Secuencia), como la posibilidad de tras realizar las configuraciones deseadas jugar un nivel personalizado.
 
-## ![][image5]
-
- Imagen 4 “Pantalla de Selección de Minijuego”
+<p align="center"><em>Imagen 4 - “Pantalla de Selección de Minijuego”</em></p>
 
 ### Minijuego Vocabulario
 
 Este minijuego consiste en tratar de seleccionar de los pictogramas que se nos presentan en cada ronda, aquel que corresponda con la palabra que asimismo será la designada como correcta en cada ronda. La imagen 5 muestra una ronda de este minijuego. El vocabulario a trabajar ha de ser previamente seleccionado en el menú de configuración de las opciones disponibles: Animales, Comida o Transportes.
 
-**![][image6]**  
- Imagen 5 “Ronda del minijuego de Vocabulario”
+<p align="center"><em>Imagen 5 - “Ronda del minijuego de Vocabulario”</em></p>
 
 El minijuego Vocabulario cuenta con tres niveles preconfigurados: Nivel Fácil con 3 imágenes y 3 rondas, Nivel Medio con 3 imágenes y 5 rondas, Nivel Difícil con 5 imágenes y 4 rondas. Además si se selecciona el botón ‘Vocabulario extra’ se dará comienzo a una partida con la configuración que se haya guardado por última vez en el menú de configuración correspondiente.
 
@@ -90,9 +80,7 @@ El minijuego Vocabulario cuenta con tres niveles preconfigurados: Nivel Fácil c
 
 Para acceder a este menú desde la pantalla de selección de minijuego deberemos pulsar en el botón cuyo icono es un engranaje y se encuentra situado en la sección de Vocabulario. Al hacer clic se nos abre la pantalla que podemos ver en la imagen 6\.
 
-## ![][image7]
-
-  Imagen 6 “Pantalla de Configuración del minijuego Vocabulario”
+<p align="center"><em>magen 6 - “Pantalla de Configuración del minijuego Vocabulario”</em></p>I
 
 En esta pantalla podremos registrar tanto la categoría con la que deseamos en ese momento trabajar así como posibles combinaciones de número de imágenes y rondas tal y como deseemos dentro de las posibilidades previamente establecidas. Asimismo a las configuraciones se les podrá poner un nombre único y serán guardadas en un listado de modo que si deseamos volver a una configuración previa sea tan sencillo como seleccionarla del desplegable correspondiente. Una vez configurado los parámetros deseados se procederá a tocar el botón de la parte inferior ‘Guardar configuración’ que guardará los datos y nos devolverá a la pantalla de selección de minijuego.
 
@@ -100,8 +88,7 @@ En esta pantalla podremos registrar tanto la categoría con la que deseamos en e
 
 Este minijuego consiste en tratar de seleccionar de las imágenes que se nos presentan en cada ronda, aquellas que correspondan o reflejen la emoción con la que se está trabajando. La emoción a trabajar ha de ser previamente seleccionada en el menú de configuración de las opciones disponibles: Felicidad, Tristeza, Sorpresa, Miedo, Confusión o Enfado. Podemos ver el ejemplo de una ronda en la imagen 7\.
 
-**![][image8]**  
- Imagen 7 “Ronda del minijuego de Emociones”
+<p align="center"><em>Imagen 7 - “Ronda del minijuego de Emociones”</em></p>
 
 El minijuego Emociones cuenta con dos niveles preconfigurados: Nivel Fácil con 3 imágenes totales y 1 correcta por ronda siendo 3 rondas, Nivel Difícil con 5 imágenes totales y 2 correctas por ronda siendo 3 rondas. Además si se selecciona el botón ‘Emociones extra’ se dará comienzo a una partida con la configuración que se haya guardado por última vez en el menú de configuración correspondiente.
 
@@ -109,9 +96,7 @@ El minijuego Emociones cuenta con dos niveles preconfigurados: Nivel Fácil con 
 
 Para acceder a este menú desde la pantalla de selección de minijuego deberemos pulsar en el botón cuyo icono es un engranaje y se encuentra situado en la sección de Emociones. Al hacer clic se abrirá la pantalla que podemos ver en la imagen 8\.
 
-## ![][image9]
-
-Imagen 8 “Pantalla de Configuración del minijuego Emociones”
+<p align="center"><em>Imagen 8 - “Pantalla de Configuración del minijuego Emociones”</em></p>
 
 En esta pantalla podremos registrar tanto la emoción con la que deseamos en ese momento trabajar así como posibles combinaciones de número de imágenes totales, número de imágenes correctas por ronda y rondas tal y como deseemos dentro de las posibilidades previamente establecidas. Asimismo a las configuraciones se les podrá poner un nombre único y serán guardadas en un listado de modo que si deseamos volver a una configuración previa sea tan sencillo como seleccionarla del desplegable correspondiente. Una vez configurado los parámetros deseados se procederá a tocar el botón de la parte inferior ‘Guardar configuración’ que guardará los datos y nos devolverá a la pantalla de selección de minijuego.
 
@@ -119,20 +104,16 @@ En esta pantalla podremos registrar tanto la emoción con la que deseamos en ese
 
 Este minijuego consiste en, tras haber visualizado previamente una secuencia temporal temática de pictogramas, como se ve en la imagen 9\.
 
-**![][image10]**  
- Imagen 9 “Previsualización en ronda del minijuego de Secuencia”
+<p align="center"><em>Imagen 9 - “Previsualización en ronda del minijuego de Secuencia”</em></p>
 
 Tratar de seleccionar estos en el orden correcto en la pantalla que sale tras hacer clic en el botón ‘Continuar’, el cual da paso a la pantalla que se ve en la imagen 10\. La secuencia temática a trabajar ha de ser previamente seleccionada en el menú de configuración de las opciones disponibles.
 
-**![][image11]**  
- Imagen 10 “Selección en ronda del minijuego de Secuencia”
+<p align="center"><em>Imagen 10 - “Selección en ronda del minijuego de Secuencia”</em></p>
 
 #### Menú configuración Secuencia
 
 Para acceder a este menú desde la pantalla de selección de minijuego deberemos pulsar en el botón cuyo icono es un engranaje y se encuentra situado en la sección de Secuencia. Al hacer clic se abrirá la pantalla que podemos ver en la imagen 11\.
 
-## ![][image12]
-
-Imagen 11 “Pantalla de Configuración del minijuego Secuencia”
+<p align="center"><em>Imagen 11 - “Pantalla de Configuración del minijuego Secuencia”</em></p>
 
 En esta pantalla pondremos la secuencia con la que deseamos en ese momento trabajar. Asimismo a las configuraciones se les podrá poner un nombre único y serán guardadas en un listado de modo que si deseamos volver a una configuración previa sea tan sencillo como seleccionar el nombre de la configuración en el desplegable correspondiente. Una vez configurados los parámetros deseados se procederá a tocar el botón de la parte inferior ‘Guardar configuración’ que guardará los datos y nos devolverá a la pantalla de selección de minijuego.
