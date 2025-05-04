@@ -45,13 +45,13 @@ Según abrimos la aplicación se nos muestra la página de inicio, que contará 
 <p align="center">
   <img src="https://github.com/DavidChGA/social-sprouts/wiki/img/Home.jpeg" alt="Página de inicio" width="500"/>
 </p>
-<p align="center"><em>Imagen 1 - “Pantalla de Inicio de la App”</em></p>
+<p align="center"><em>Imagen 1 - “Pantalla de Inicio de Social Sprouts”</em></p>
 
 ### Menú de configuración del usuario
 
 Para acceder a este menú desde la pantalla de inicio deberemos pulsar en el botón cuyo icono es la silueta de una persona, el cual podemos ver en la imagen 1 bajo el botón ‘Modo minijuegos’.
 
-En esta pantalla, la cual se puede ver en la imagen 2, podremos gestionar el usuario que utilizará en ese momento la app. Tendremos la opción de usar uno creado previamente (lo que cargará su configuración para la sesión) o crear uno nuevo, en ambos casos para confirmar el cambio se debe dar clic a ‘Guardar configuración’. En caso de querer crear uno nuevo, damos clic en ‘Usuarios’ y seleccionamos la opción de ‘Nuevo Usuario’. Se nos mostrará un formulario solicitando un nombre, edad (inicializada a 8 por defecto), género (Femenino, Masculino, No binario), grado de Tea (Grado 1, Grado 2, Grado 3\) y un botón pulsador que determinará si los sonidos de la aplicación estén activados o no. Una vez configurado el usuario se procederá a tocar el botón de la parte inferior ‘Guardar configuración’ que guardará los datos y nos devolverá a la pantalla de inicio.
+En esta pantalla, la cual se puede ver en la imagen 2, podremos gestionar el usuario que utilizará en ese momento la app. Tendremos la opción de usar uno creado previamente (lo que cargará su configuración para la sesión) o crear uno nuevo, en ambos casos para confirmar el cambio se debe dar clic a ‘Guardar configuración’. En caso de querer crear uno nuevo, damos clic en ‘Usuarios’ y seleccionamos la opción de ‘Nuevo Usuario’. Se nos mostrará un formulario solicitando un nombre, edad (inicializada a 8 por defecto), género (Femenino, Masculino, No binario), grado de TEA (Grado 1, Grado 2, Grado 3\) y un botón pulsador que determinará si los sonidos de la aplicación estén activados o no. Una vez configurado el usuario se procederá a tocar el botón de la parte inferior ‘Guardar configuración’ que guardará los datos y nos devolverá a la pantalla de inicio.
 
 <p align="center">
   <img src="https://github.com/DavidChGA/social-sprouts/wiki/img/User.jpeg" alt="Configuración de usuario" width="500"/>
@@ -60,16 +60,14 @@ En esta pantalla, la cual se puede ver en la imagen 2, podremos gestionar el usu
 
 ### Menú de configuración del modo Partida
 
-Para acceder a este menú desde la pantalla de inicio deberemos pulsar en el botón cuyo icono es un engranaje, al hacerlo veremos lo que se muestra en la imagen 3. 
+Para acceder a este menú desde la Pantalla de inicio deberemos pulsar en el botón cuyo icono es un engranaje. Desde él podremos configurar una sesión programada ligada al usuario que esté activo en el momento en que se modifica la sesión.
+
+En esta pantalla (Imagen 3) tenemos, en el lado izquierdo, la lista de módulos que contiene la partida, indicándose en azul los módulos que refieren al minijuego de vocabulario, en rojo los que son de secuencia y en verde aquellos que tratan las emociones. Junto a cada módulo indicado en la lista hay una cruz que permite eliminar ese módulo de la lista, lo que también lo eliminará de la partida. También tendremos la posibilidad de mantenerlos pulsados y deslizando cambiar el orden de los módulos dentro de la sesión. A su vez, en el lado derecho, tenemos los tres botones que nos permiten añadir nuevos módulos a la partida, estos mantienen el código de colores indicado anteriormente. Una vez clicado cualquiera de los botones, la configuración  de cada módulo será igual que si estuviésemos configurando el minijuego por separado. Al hacer pulsar en ‘Guardar Configuración’, el módulo será añadido a la lista y formará parte de nuestra partida. En caso de querer eliminar un nuevo módulo, se puede hacer uso de la cruz como se ha explicado anteriormente.
 
 <p align="center">
   <img src="https://github.com/DavidChGA/social-sprouts/wiki/img/SessionConfig.jpeg" alt="Configuración de sesión" width="500"/>
 </p>
 <p align="center"><em>Imagen 3 - “Pantalla de Configuración de Sesión”</em></p>
-
-Esta pantalla nos permite configurar la sesión que queramos guardar en la app, cada sesión quedará configurada para el usuario que esté logueado en el momento en que se modifica la sesión.
-
-En esta pantalla tenemos, en el lado izquierdo, la lista de módulos que contiene la partida, indicándose en azul los módulos que refieren al minijuego de vocabulario, en rojo los que son de secuencia y en verde aquellos que tratan las emociones. Junto a cada módulo indicado en la lista hay una cruz que permite eliminar ese módulo de la lista, lo que también lo eliminará de la partida. También tendremos la posibilidad de mantenerlos pulsados y deslizando cambiar el orden de los módulos dentro de la sesión. A su vez, en el lado derecho, tenemos los tres botones que nos permiten añadir nuevos módulos a la partida, estos mantienen el código de colores indicado anteriormente. Una vez haya click en cada botón la configuración  de cada módulo será igual que si estuviésemos configurando el minijuego por separado, más adelante en el manual se explica cada configuración en detalle. Al hacer click en ‘Guardar Configuración’, el módulo será añadido a la lista y formará parte de nuestra partida. En caso de querer eliminar un nuevo módulo, se puede hacer uso de la cruz como se ha explicado anteriormente.
 
 ## Modo Partida
 
@@ -94,7 +92,7 @@ Este minijuego consiste en tratar de seleccionar de los pictogramas que se nos p
 </p>
 <p align="center"><em>Imagen 5 - “Ronda del minijuego de Vocabulario”</em></p>
 
-El minijuego Vocabulario cuenta con tres niveles preconfigurados: Nivel Fácil con 3 imágenes y 3 rondas, Nivel Medio con 3 imágenes y 5 rondas, Nivel Difícil con 5 imágenes y 4 rondas. Además si se selecciona el botón ‘Vocabulario extra’ se dará comienzo a una partida con la configuración que se haya guardado por última vez en el menú de configuración correspondiente.
+El minijuego Vocabulario cuenta con tres niveles preconfigurados: Nivel Fácil con 3 imágenes y 3 rondas, Nivel Medio con 3 imágenes y 5 rondas y Nivel Difícil con 5 imágenes y 4 rondas. Además si se selecciona el botón ‘Vocabulario extra’ se dará comienzo a una partida con la configuración que se haya guardado por última vez en el menú de configuración correspondiente.
 
 #### Menú configuración Vocabulario
 
